@@ -1,40 +1,110 @@
 {
-  "generated": "2026-11-10T01:01:09.285Z",
+  "generated": "2026-12-02T03:28:38.558Z",
   "items": [
     {
-      "image": "/images/gallery/trunk-loading.webp",
-      "width": 1024,
-      "height": 1280
+      "image": "/images/gallery/guest-selfie-1.webp",
+      "width": 900,
+      "height": 1600
     },
     {
-      "image": "/images/gallery/terminal-walk.webp",
-      "width": 1024,
-      "height": 512
+      "image": "/images/gallery/guest-selfie-2.webp",
+      "width": 1600,
+      "height": 1202
     },
     {
-      "image": "/images/gallery/name-sign.webp",
-      "width": 1024,
-      "height": 512
+      "image": "/images/gallery/guest-selfie-3.webp",
+      "width": 1600,
+      "height": 1202
     },
     {
-      "image": "/images/gallery/luggage-cart.webp",
-      "width": 1024,
-      "height": 1280
+      "image": "/images/gallery/baiyun-terminal-01.webp",
+      "width": 1600,
+      "height": 1200
     },
     {
-      "image": "/images/gallery/gabriella-name-sign.webp",
-      "width": 1080,
-      "height": 1440
+      "image": "/images/gallery/baiyun-terminal-02.webp",
+      "width": 1600,
+      "height": 1200
     },
     {
-      "image": "/images/gallery/curbside-wait.webp",
-      "width": 1024,
-      "height": 640
+      "image": "/images/gallery/baiyun-terminal-03.webp",
+      "width": 1600,
+      "height": 1200
     },
     {
-      "image": "/images/gallery/cabin-mpv.webp",
-      "width": 1024,
-      "height": 640
+      "image": "/images/gallery/baiyun-terminal-04.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-05.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-06.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-07.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-08.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-09.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-10.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-11.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-12.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-13.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-14.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-15.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-16.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-17.webp",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "image": "/images/gallery/baiyun-terminal-18.webp",
+      "width": 1600,
+      "height": 1200
     }
   ]
 }
