@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-02T06:17:03.808Z",
+  "generated": "2026-12-03T03:50:54.891Z",
   "items": [
+    {
+      "id": "verified-guest-back-in-riga",
+      "type": "image",
+      "image": "/images/reviews/verified-guest-back-in-riga.jpg",
+      "video": "",
+      "poster": "/images/reviews/verified-guest-back-in-riga.jpg",
+      "name": "Verified guest",
+      "text": "Everything was really good. Everything was on time!",
+      "rating": 5,
+      "service": "Airport transfer",
+      "date": "December 2026",
+      "alt": "WhatsApp conversation screenshot — a guest back in Riga says everything was really good and on time"
+    },
     {
       "id": "verified-guest-recommended-us",
       "type": "image",
