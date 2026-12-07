@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-03T03:50:54.891Z",
+  "generated": "2026-12-07T00:37:33.034Z",
   "items": [
+    {
+      "id": "verified-guest-friendly-driver",
+      "type": "image",
+      "image": "/images/reviews/verified-guest-friendly-driver.jpg",
+      "video": "",
+      "poster": "/images/reviews/verified-guest-friendly-driver.jpg",
+      "name": "Verified guest",
+      "text": "Yes, he's very friendly & helpful, thanks for your support",
+      "rating": 5,
+      "service": "Airport transfer",
+      "date": "December 2026",
+      "alt": "WhatsApp conversation screenshot — a guest thanks CantonPickup for a friendly and helpful driver"
+    },
     {
       "id": "verified-guest-back-in-riga",
       "type": "image",
